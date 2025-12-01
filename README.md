@@ -1,5 +1,5 @@
 
-<h1 align="center">Hi 👋, I'm Ayed Ayan Haider</h1>
+<h1 align="center">Hi 👋, I'm Syed Ayan Haider</h1>
 <h3 align="center">A passionate Generative AI Engineer and Full Stack Developer.</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=syedhaider1official-arch&label=Profile%20views&color=0e75b6&style=flat" alt="syedhaider1official-arch" /> </p>
