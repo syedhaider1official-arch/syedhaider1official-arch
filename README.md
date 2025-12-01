@@ -4,7 +4,6 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=syedhaider1official-arch&label=Profile%20views&color=0e75b6&style=flat" alt="syedhaider1official-arch" /> </p>
 
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
 
 - 👨‍💻 All of my projects are available at [my portfolio](https://www.khursheed.online/)  
   
@@ -17,13 +16,4 @@
 <a href="https://www.leetcode.com/khursheed6577" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="khursheed6577" height="30" width="40" /></a>
 </p>
 
-### GitHub Trophies:
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=syedhaider1official-arch)](https://github.com/syedhaider1official-arch/github-profile-trophy)
-
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=syedhaider1official-arch&show_icons=true&locale=en&layout=compact" alt="syedhaider1official-arch" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=syedhaider1official-arch&show_icons=true&locale=en" alt="syedhaider1official-arch" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=syedhaider1official-arch&" alt="syedhaider1official-arch" /></p>
